@@ -1,0 +1,24 @@
+[
+  {
+    "reference_year":2024,
+    "export_value_fob_usd":12340452116.0,
+    "export_volume_kg":2872090750.0,
+    "average_value_usd_kg":4.2967,
+    "destination_countries":143,
+    "exported_ncms":8,
+    "exporting_states":22,
+    "exporter_municipalities":257,
+    "previous_export_value_fob_usd":8086535975.0,
+    "previous_export_volume_kg":2210194201.0,
+    "export_value_growth_pct":52.6,
+    "export_volume_growth_pct":29.95,
+    "top_destination_country":"Estados Unidos",
+    "top_destination_country_iso3":"USA",
+    "top_destination_value_fob_usd":2074730928.0,
+    "top_export_state":"MG",
+    "top_state_export_value_fob_usd":7896144725.0,
+    "top_export_ncm":"09011110",
+    "top_export_ncm_description":"Café não torrado, não descafeinado, em grão",
+    "top_product_export_value_fob_usd":11331933183.0
+  }
+]

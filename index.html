@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Café em Dados — inteligência sobre a cadeia do café brasileiro."
+    >
+
+    <title>Café em Dados</title>
+
+    <!-- Favicon -->
+    <link
+        rel="icon"
+        type="image/png"
+        href="./public/coffee-symbol.png"
+    >
+
+    <!-- CSS -->
+    <link
+        rel="stylesheet"
+        href="./styles.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         Header
+         ===================================================== -->
+
+    <header class="site-header">
+
+        <a
+            href="#home"
+            class="brand"
+            aria-label="Café em Dados"
+        >
+
+            <div class="brand-icon-wrapper">
+
+                <img
+                    src="./public/coffee-symbol.png"
+                    alt=""
+                    class="brand-icon"
+                >
+
+            </div>
+
+
+            <div class="brand-text">
+
+                <strong>
+                    Café em Dados
+                </strong>
+
+                <span>
+                    Cadeia do café brasileiro
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <button
+            id="menu-button"
+            class="menu-button"
+            type="button"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+        >
+            ☰
+        </button>
+
+
+        <nav
+            id="nav"
+            class="nav"
+            aria-label="Navegação principal"
+        >
+
+            <a href="#home">
+                Início
+            </a>
+
+            <a href="#qualidade">
+                Qualidade
+            </a>
+
+            <a href="#producao">
+                Produção
+            </a>
+
+            <a href="#exportacao">
+                Exportação
+            </a>
+
+            <a href="#industria">
+                Indústria
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================================
+         Aplicação
+         ===================================================== -->
+
+    <main
+        id="app"
+        class="container"
+    >
+
+        <div class="loading">
+            Carregando...
+        </div>
+
+    </main>
+
+
+    <!-- =====================================================
+         Footer
+         ===================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-project">
+
+            <strong>
+                Café em Dados
+            </strong>
+
+            <span>
+                Dados públicos sobre a cadeia do café brasileiro.
+            </span>
+
+        </div>
+
+
+        <a
+            href="https://github.com/Gustav0Luiz"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-author"
+        >
+            © Gustavo Ribeiro
+        </a>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="./app.js"></script>
+
+</body>
+
+</html>

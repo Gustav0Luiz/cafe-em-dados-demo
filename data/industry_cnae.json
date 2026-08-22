@@ -1,0 +1,35 @@
+[
+  {
+    "cnae":"1081302",
+    "cnae_descricao":"Torrefação e moagem de café",
+    "establishments":12075,
+    "companies":10818,
+    "principal_establishments":8204,
+    "secondary_establishments":3871,
+    "states_count":27,
+    "municipalities_count":2047,
+    "active_establishments":5293
+  },
+  {
+    "cnae":"1081301",
+    "cnae_descricao":"Beneficiamento de café",
+    "establishments":4494,
+    "companies":3825,
+    "principal_establishments":679,
+    "secondary_establishments":3815,
+    "states_count":27,
+    "municipalities_count":968,
+    "active_establishments":2901
+  },
+  {
+    "cnae":"1082100",
+    "cnae_descricao":"Fabricação de produtos à base de café",
+    "establishments":1581,
+    "companies":1394,
+    "principal_establishments":279,
+    "secondary_establishments":1302,
+    "states_count":27,
+    "municipalities_count":656,
+    "active_establishments":1021
+  }
+]

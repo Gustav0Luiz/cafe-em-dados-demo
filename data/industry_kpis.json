@@ -1,0 +1,17 @@
+[
+  {
+    "reference_snapshot":"2026-08",
+    "companies":13346,
+    "establishments":15229,
+    "active_establishments":7127,
+    "active_establishments_share_pct":46.8,
+    "states_with_establishments":27,
+    "municipalities_with_establishments":2189,
+    "oldest_activity_date":"1944-01-01T00:00:00.000",
+    "top_state":"MG",
+    "top_state_establishments":5422,
+    "top_cnae":"1081302",
+    "top_cnae_description":"Torrefação e moagem de café",
+    "top_cnae_establishments":12075
+  }
+]
